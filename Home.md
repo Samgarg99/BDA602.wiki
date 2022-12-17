@@ -80,3 +80,18 @@ Random forest importance scores the features based on their performance and thei
 <img width="1512" alt="Screen Shot 2022-12-17 at 2 03 41 PM" src="https://user-images.githubusercontent.com/89710372/208267629-87d27c57-6ad0-4a29-92e3-ff6dc6163c9f.png">
 
 
+## Correlation matrix- 
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 42 PM" src="https://user-images.githubusercontent.com/89710372/208268002-b01175fd-1702-460d-87c9-a32ff53730fb.png">
+
+
+## T-scores and P-values
+
+P-value or probability value, is a number used for null-hypothesis significance testing. If the p-value for a variable is less than 0.05, it is statistically significant and probably a worthwhile addition to the regression model.  Changes in the independent variable are associated with changes in the dependent variable at the population level. (Reference- Google)
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 24 PM" src="https://user-images.githubusercontent.com/89710372/208269163-a15c2b59-69b9-4a71-9bdc-743f1ded429d.png">
+
+
+The variable with lowest p-value is rolling sum of strikeout for starting home pitcher and the variable with highest p-value is rolling sum of home-runs for starting home pitcher.
+
+
