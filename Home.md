@@ -61,4 +61,22 @@ The output of the sql file is loaded into the python and used for our analysis.
 4. Rolling sum of Hit
 5. Rolling sum of Strikeout
 
+### All the above features are calculated based on the rolling averages and are calculated for both, home and away team. So, this makes total of 30 features with 15 original. 
+
+## Additional Features- 
+
+In addition to the 15 features, I have created a 2 features which are solely based on the team performance rather than the batter's or pitcher's individual performance. These features are - 
+
+1. Nth match's win percentage -> Number of wins in first n matches / n matches
+
+2. Log5 -> (Pa -(Pa ⋅ Ph))/(Pa+Ph-(2 ⋅ Pa ⋅ Ph) where Pa is the percentage of games won by away team and Ph is the percentage of games won by home team
+
+
+
+## Random Forest Importance- 
+
+Random forest importance scores the features based on their performance and their ability to predict the outcome. The highest importance feature comes out to be Walk_to_strikeout_ratio. The least important feature is Stating_pitcher_hit_by_pitch. 
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 2 03 41 PM" src="https://user-images.githubusercontent.com/89710372/208267629-87d27c57-6ad0-4a29-92e3-ff6dc6163c9f.png">
+
 
