@@ -92,6 +92,15 @@ P-value or probability value, is a number used for null-hypothesis significance 
 <img width="1512" alt="Screen Shot 2022-12-17 at 2 07 24 PM" src="https://user-images.githubusercontent.com/89710372/208269163-a15c2b59-69b9-4a71-9bdc-743f1ded429d.png">
 
 
-The variable with lowest p-value is rolling sum of strikeout for starting home pitcher and the variable with highest p-value is rolling sum of home-runs for starting home pitcher.
+The variable with lowest p-value and statistically the most significant one is rolling sum of strikeout for starting home pitcher and the variable with highest p-value is rolling sum of home-runs for starting home pitcher and statistically the least significant.
 
+
+## Mean of Response- 
+
+The data is divided into bins and mean of each bin is compared to the mean of response for that bin. If the variable has higher mean of response score unweighted/weighted, the variable has a higher significance and the response is more dependent on that variable. But if the score is low, response doesn't respond greatly to that variable. 
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 30 PM" src="https://user-images.githubusercontent.com/89710372/208269908-cb1b6118-0a93-4c25-9b1f-68cbf2a1a3b3.png">
+
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 34 PM" src="https://user-images.githubusercontent.com/89710372/208269910-5488f732-ae20-4529-9fbd-8df08146f360.png">
 
