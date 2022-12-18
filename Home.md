@@ -30,7 +30,7 @@ Multiple new tables are created by combining the original datasets by using join
 
 # Loading the data- 
 
-The output of the sql file is loaded into the python and used for our analysis. 
+The output of the sql file is loaded into the python and used for our analysis. It can be either done my establishing a connection with MariaDB or saving the sql result into a csv file and loading it into python. 
 
 
 # Feature Generation- 
@@ -61,7 +61,7 @@ The output of the sql file is loaded into the python and used for our analysis.
 4. Rolling sum of Hit
 5. Rolling sum of Strikeout
 
-### All the above features are calculated based on the rolling averages and are calculated for both, home and away team. So, this makes total of 30 features with 15 original. 
+### All the above features are calculated based on the 100 days rolling averages and are calculated for both, home and away team. So, this makes total of 30 features with 15 original. 
 
 
 
@@ -110,10 +110,14 @@ This plot shows the correlation between the predictors. +1 shows a high positive
 
 # Brute Force
 
-It calculates the mean of response of two variables with respect to the response. 
+It calculates the difference of mean of response of combination of two variables with respect to the response. 
+
+The following plot shows the brute force variable combination with the highest score. 
 
 <img width="1512" alt="Screen Shot 2022-12-17 at 4 21 11 PM" src="https://user-images.githubusercontent.com/89710372/208271160-033aa71d-ef47-40d4-b185-4eb671188118.png">
 
+
+The following plot shows the brute force variable combination with the lowest score. 
 
 <img width="1512" alt="Screen Shot 2022-12-17 at 5 06 47 PM" src="https://user-images.githubusercontent.com/89710372/208272221-65e72d82-9dde-46b3-8e4f-82f422f89236.png">
 
