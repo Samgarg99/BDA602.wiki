@@ -173,3 +173,7 @@ I have used 2 additional models - Naive bases and Decision tree. the accuracy gi
 
 <img width="728" alt="Screen Shot 2022-12-17 at 4 57 08 PM" src="https://user-images.githubusercontent.com/89710372/208271971-053d9e7c-9606-46e7-8661-8d134fbdb14a.png">
 
+
+# Conclusion- 
+
+Accuracy of prediction depends majorly on the features rather than the model. Most of the models used in this project have similar accuracy and creating an additional features improved the accuracy. 
