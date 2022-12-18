@@ -114,9 +114,8 @@ It calculates the mean of response of two variables with respect to the response
 
 <img width="1512" alt="Screen Shot 2022-12-17 at 4 21 11 PM" src="https://user-images.githubusercontent.com/89710372/208271160-033aa71d-ef47-40d4-b185-4eb671188118.png">
 
-<img width="1512" alt="Screen Shot 2022-12-17 at 4 21 12 PM" src="https://user-images.githubusercontent.com/89710372/208271133-84cba721-f263-4107-beda-334ed085cbd0.png">
 
-<img width="1512" alt="Screen Shot 2022-12-17 at 5 06 28 PM" src="https://user-images.githubusercontent.com/89710372/208272197-6f18fef0-e2bd-4d8c-ab2c-a43076c8e192.png">
+<img width="1512" alt="Screen Shot 2022-12-17 at 5 06 47 PM" src="https://user-images.githubusercontent.com/89710372/208272221-65e72d82-9dde-46b3-8e4f-82f422f89236.png">
 
 
 # Model Building- 
