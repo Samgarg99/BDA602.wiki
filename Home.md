@@ -73,19 +73,14 @@ In addition to the 15 features, I have created a 2 features which are solely bas
 
 
 
-## Random Forest Importance- 
+# Random Forest Importance- 
 
 Random forest importance scores the features based on their performance and their ability to predict the outcome. The highest importance feature comes out to be Walk_to_strikeout_ratio. The least important feature is Stating_pitcher_hit_by_pitch. 
 
 <img width="1512" alt="Screen Shot 2022-12-17 at 2 03 41 PM" src="https://user-images.githubusercontent.com/89710372/208267629-87d27c57-6ad0-4a29-92e3-ff6dc6163c9f.png">
 
 
-## Correlation matrix- 
-
-<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 42 PM" src="https://user-images.githubusercontent.com/89710372/208268002-b01175fd-1702-460d-87c9-a32ff53730fb.png">
-
-
-## T-scores and P-values
+# T-scores and P-values
 
 P-value or probability value, is a number used for null-hypothesis significance testing. If the p-value for a variable is less than 0.05, it is statistically significant and probably a worthwhile addition to the regression model.  Changes in the independent variable are associated with changes in the dependent variable at the population level. (Reference- Google)
 
@@ -95,12 +90,39 @@ P-value or probability value, is a number used for null-hypothesis significance 
 The variable with lowest p-value and statistically the most significant one is rolling sum of strikeout for starting home pitcher and the variable with highest p-value is rolling sum of home-runs for starting home pitcher and statistically the least significant.
 
 
-## Mean of Response- 
+# Mean of Response- 
 
 The data is divided into bins and mean of each bin is compared to the mean of response for that bin. If the variable has higher mean of response score unweighted/weighted, the variable has a higher significance and the response is more dependent on that variable. But if the score is low, response doesn't respond greatly to that variable. 
+
+Graph below shows a variable with least statistical significance and low interaction between response and variable.
 
 <img width="1512" alt="Screen Shot 2022-12-17 at 2 07 30 PM" src="https://user-images.githubusercontent.com/89710372/208269908-cb1b6118-0a93-4c25-9b1f-68cbf2a1a3b3.png">
 
 
+Graph below shows a variable with high statistical significance and high dependance between response and variable.
+
 <img width="1512" alt="Screen Shot 2022-12-17 at 2 07 34 PM" src="https://user-images.githubusercontent.com/89710372/208269910-5488f732-ae20-4529-9fbd-8df08146f360.png">
+
+
+
+# Correlation matrix- 
+
+This plot shows the correlation between the predictors. +1 shows a high positive correlation, 0 score depicts no correlation and -1 shows a negative correlation. Usually the variables with high correlation are dropped out to prevent the multicollinearity issue but since our major aim is to predict the goals, multicollinearity won't be an issue. 
+ 
+<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 42 PM" src="https://user-images.githubusercontent.com/89710372/208268002-b01175fd-1702-460d-87c9-a32ff53730fb.png">
+
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 50 PM" src="https://user-images.githubusercontent.com/89710372/208270751-1912c130-9ef1-41c7-a58d-375222ed72ff.png">
+
+
+
+# Brute Force
+
+It calculates the mean of response of two variables with respect to the response. 
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 4 21 11 PM" src="https://user-images.githubusercontent.com/89710372/208271160-033aa71d-ef47-40d4-b185-4eb671188118.png">
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 4 21 12 PM" src="https://user-images.githubusercontent.com/89710372/208271133-84cba721-f263-4107-beda-334ed085cbd0.png">
+
+
 
