@@ -88,12 +88,12 @@ The data is divided into bins and mean of each bin is compared to the mean of re
 
 Graph below shows a variable with least statistical significance and low interaction between response and variable.
 
-<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 30 PM" src="https://user-images.githubusercontent.com/89710372/208269908-cb1b6118-0a93-4c25-9b1f-68cbf2a1a3b3.png">
+<img width="1512" alt="Screen Shot 2022-12-17 at 5 06 24 PM" src="https://user-images.githubusercontent.com/89710372/208272182-921f9c93-b42a-4530-a0a7-391a897924e1.png">
 
 
 Graph below shows a variable with high statistical significance and high dependance between response and variable.
 
-<img width="1512" alt="Screen Shot 2022-12-17 at 2 07 34 PM" src="https://user-images.githubusercontent.com/89710372/208269910-5488f732-ae20-4529-9fbd-8df08146f360.png">
+<img width="1512" alt="Screen Shot 2022-12-17 at 5 06 28 PM" src="https://user-images.githubusercontent.com/89710372/208272183-83793e30-cd10-4bb9-8f48-b1cecc991e37.png">
 
 
 
@@ -115,6 +115,8 @@ It calculates the mean of response of two variables with respect to the response
 <img width="1512" alt="Screen Shot 2022-12-17 at 4 21 11 PM" src="https://user-images.githubusercontent.com/89710372/208271160-033aa71d-ef47-40d4-b185-4eb671188118.png">
 
 <img width="1512" alt="Screen Shot 2022-12-17 at 4 21 12 PM" src="https://user-images.githubusercontent.com/89710372/208271133-84cba721-f263-4107-beda-334ed085cbd0.png">
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 5 06 28 PM" src="https://user-images.githubusercontent.com/89710372/208272197-6f18fef0-e2bd-4d8c-ab2c-a43076c8e192.png">
 
 
 # Model Building- 
