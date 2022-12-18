@@ -63,14 +63,6 @@ The output of the sql file is loaded into the python and used for our analysis.
 
 ### All the above features are calculated based on the rolling averages and are calculated for both, home and away team. So, this makes total of 30 features with 15 original. 
 
-## Additional Features- 
-
-In addition to the 15 features, I have created a 2 features which are solely based on the team performance rather than the batter's or pitcher's individual performance. These features are - 
-
-1. Nth match's win percentage -> Number of wins in first n matches / n matches
-
-2. Log5 -> (Pa -(Pa ⋅ Ph))/(Pa+Ph-(2 ⋅ Pa ⋅ Ph) where Pa is the percentage of games won by away team and Ph is the percentage of games won by home team
-
 
 
 # Random Forest Importance- 
@@ -125,4 +117,54 @@ It calculates the mean of response of two variables with respect to the response
 <img width="1512" alt="Screen Shot 2022-12-17 at 4 21 12 PM" src="https://user-images.githubusercontent.com/89710372/208271133-84cba721-f263-4107-beda-334ed085cbd0.png">
 
 
+# Model Building- 
+
+## Data Split- 
+
+I have done a 80-20 train-test data split based on the dates. 
+
+## Models Used- 
+
+The main classification models that I used for prediction are - 
+
+1. Random forest classifier
+2. Logistic regression
+3. Support vector machine
+
+
+## Feature selection- 
+
+I used the top 10 high scoring features and all the features to calculate the accuracy for both the cases. Using all the features gave higher accuracy. Logistic regression and support vector model gave an accuracy of 0.564. 
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 4 34 21 PM" src="https://user-images.githubusercontent.com/89710372/208271479-67ce29e2-ab55-46f6-8f04-1a3b5c850da3.png">
+
+
+### can the accuracy be increased further? What if new features and other models are added? Let's try out.....
+
+
+## Additional Features- 
+
+In addition to the 15 features, I have created 2 features which are solely based on the team performance rather than the batter's or pitcher's individual performance. These features are - 
+
+1. Nth match's win percentage -> Number of wins in first n matches / n matches
+
+2. Log5 -> (Pa -(Pa ⋅ Ph))/(Pa+Ph-(2 ⋅ Pa ⋅ Ph) where Pa is the percentage of games won by away team and Ph is the percentage of games won by home team
+
+Log5 has the lowest p-value and the highest mean of response score. This shows that the response is highly dependent on this variable. 
+
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 4 51 40 PM" src="https://user-images.githubusercontent.com/89710372/208271869-952d914e-db53-48e5-b3dd-243ca8cd7ec0.png">
+
+
+
+### Model Evaluation- 
+
+The highest accuracy is given by the support vector model which is 0.573 and 1% higher than before. 
+
+<img width="1512" alt="Screen Shot 2022-12-17 at 4 56 50 PM" src="https://user-images.githubusercontent.com/89710372/208271952-6cf2fe5e-d02d-4331-8ef4-f84c77acea33.png">
+
+
+I have used 2 additional models - Naive bases and Decision tree. the accuracy given by them is similar to the other models. 
+
+<img width="728" alt="Screen Shot 2022-12-17 at 4 57 08 PM" src="https://user-images.githubusercontent.com/89710372/208271971-053d9e7c-9606-46e7-8661-8d134fbdb14a.png">
 
